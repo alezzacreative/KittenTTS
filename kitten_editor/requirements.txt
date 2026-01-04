@@ -1,0 +1,5 @@
+moviepy>=2.2.1
+PySide6>=6.0.0
+pillow
+numpy
+imageio_ffmpeg
